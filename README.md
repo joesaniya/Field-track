@@ -695,7 +695,7 @@ The recommended Flutter version for this project is **3.35.7 (Stable)**.
 ### Step 2 – Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone [<repository-url>](https://github.com/joesaniya/Field-track.git)
 cd fieldtrack
 ```
 
